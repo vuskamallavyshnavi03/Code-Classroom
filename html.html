@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HTML Masterclass | Code Classroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+}
+
+
+/* HEADER */
+
+.header{
+
+    background:linear-gradient(135deg,#ff7a00,#ffb347);
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+
+.header h1{
+
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+
+.header p{
+
+    font-size:18px;
+
+}
+
+
+
+/* COURSE CONTAINER */
+
+
+.container{
+
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+
+}
+
+
+
+/* WEEK CARD */
+
+
+.week{
+
+    background:white;
+    margin-bottom:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    overflow:hidden;
+
+}
+
+
+
+.week-title{
+
+    padding:22px;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    font-size:22px;
+    display:flex;
+    justify-content:space-between;
+
+}
+
+
+.days{
+
+    display:none;
+    padding:20px;
+
+}
+
+
+
+/* DAY CARD */
+
+
+.day{
+
+    background:#fff7ed;
+    border-left:6px solid #ff7a00;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+
+}
+
+
+.day h3{
+
+    color:#e65c00;
+    margin-bottom:10px;
+
+}
+
+
+button{
+
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:10px;
+
+}
+
+
+button:hover{
+
+    background:#e65c00;
+
+}
+
+
+
+/* LESSON CONTENT */
+
+
+.lesson{
+
+    display:none;
+    margin-top:15px;
+    background:#111;
+    color:#00ff88;
+    padding:20px;
+    border-radius:10px;
+
+}
+
+
+.lesson h4{
+
+    color:white;
+    margin-bottom:10px;
+
+}
+
+
+pre{
+
+    background:#000;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+
+}
+
+
+.footer{
+
+    text-align:center;
+    padding:30px;
+    background:#222;
+    color:white;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header class="header">
+
+<h1>🌐 HTML Masterclass</h1>
+
+<p>
+Learn HTML from Beginner to Advanced
+</p>
+
+</header>
+
+
+
+<div class="container">
+
+
+
+<!-- WEEK 1 -->
+
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+Week 1 : HTML Foundations
+<span>+</span>
+</div>
+
+
+<div class="days">
+
+
+<div class="day">
+
+<h3>Day 1 : Introduction to HTML</h3>
+
+<p>
+Learn what HTML is and how websites are created.
+</p>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+<h4>What is HTML?</h4>
+
+<p>
+HTML stands for HyperText Markup Language.
+It is used to create the structure of webpages.
+</p>
+
+
+<h4>Example:</h4>
+
+
+<pre>
+&lt;html&gt;
+
+&lt;body&gt;
+
+&lt;h1&gt;Hello World&lt;/h1&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="day">
+
+<h3>Day 2 : HTML Structure</h3>
+
+
+<p>
+Learn HTML document structure.
+</p>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>Basic HTML Structure</h4>
+
+
+<pre>
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html&gt;
+
+&lt;head&gt;
+
+&lt;title&gt;My Page&lt;/title&gt;
+
+&lt;/head&gt;
+
+
+&lt;body&gt;
+
+Content Here
+
+&lt;/body&gt;
+
+
+&lt;/html&gt;
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- WEEK 2 -->
+
+
+<div class="week">
+
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 2 : HTML Elements
+
+<span>+</span>
+
+</div>
+
+
+
+<div class="days">
+
+
+<div class="day">
+
+
+<h3>
+Day 1 : Headings and Paragraphs
+</h3>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+<div class="lesson">
+
+
+<h4>
+Heading Tags
+</h4>
+
+
+<pre>
+
+&lt;h1&gt;Main Heading&lt;/h1&gt;
+
+&lt;h2&gt;Sub Heading&lt;/h2&gt;
+
+&lt;p&gt;Paragraph Text&lt;/p&gt;
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="day">
+
+
+<h3>
+Day 2 : Links and Images
+</h3>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>
+Links
+</h4>
+
+
+<pre>
+
+&lt;a href="https://google.com"&gt;
+
+Visit Google
+
+&lt;/a&gt;
+
+
+&lt;img src="image.jpg"&gt;
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- WEEK 3 -->
+
+
+<div class="week">
+
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 3 : HTML Advanced
+
+<span>+</span>
+
+</div>
+
+
+<div class="days">
+
+
+<div class="day">
+
+<h3>
+Day 1 : Forms
+</h3>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>
+HTML Form Example
+</h4>
+
+
+<pre>
+
+&lt;form&gt;
+
+&lt;input type="text"&gt;
+
+&lt;input type="email"&gt;
+
+&lt;button&gt;Submit&lt;/button&gt;
+
+
+&lt;/form&gt;
+
+</pre>
+
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="day">
+
+<h3>
+Day 2 : Tables
+</h3>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<pre>
+
+&lt;table&gt;
+
+&lt;tr&gt;
+
+&lt;th&gt;Name&lt;/th&gt;
+
+&lt;th&gt;Age&lt;/th&gt;
+
+&lt;/tr&gt;
+
+
+&lt;/table&gt;
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+<footer class="footer">
+
+<h3>
+Code Classroom 🚀
+</h3>
+
+<p>
+Practice • Learn • Build
+</p>
+
+
+</footer>
+
+
+
+<script>
+
+
+function toggleWeek(element){
+
+let days = element.nextElementSibling;
+
+
+if(days.style.display==="block"){
+
+days.style.display="none";
+
+element.querySelector("span").innerHTML="+";
+
+}
+
+else{
+
+days.style.display="block";
+
+element.querySelector("span").innerHTML="-";
+
+}
+
+}
+
+
+
+function showLesson(button){
+
+
+let lesson = button.nextElementSibling;
+
+
+if(lesson.style.display==="block"){
+
+lesson.style.display="none";
+
+button.innerHTML="Explore Lesson";
+
+}
+
+else{
+
+lesson.style.display="block";
+
+button.innerHTML="Hide Lesson";
+
+}
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>

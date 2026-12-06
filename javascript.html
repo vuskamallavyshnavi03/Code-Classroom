@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JavaScript Masterclass | Code Classroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* HEADER */
+
+.header{
+
+    background:linear-gradient(135deg,#f7df1e,#f0c419);
+    color:#222;
+    padding:40px;
+    text-align:center;
+
+}
+
+.header h1{
+
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+.header p{
+
+    font-size:18px;
+
+}
+
+/* COURSE CONTAINER */
+
+.container{
+
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+
+}
+
+/* WEEK CARD */
+
+.week{
+
+    background:white;
+    margin-bottom:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    overflow:hidden;
+
+}
+
+.week-title{
+
+    padding:22px;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    font-size:22px;
+    display:flex;
+    justify-content:space-between;
+
+}
+
+.days{
+
+    display:none;
+    padding:20px;
+
+}
+
+/* DAY CARD */
+
+.day{
+
+    background:#fffde7;
+    border-left:6px solid #f7df1e;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+
+}
+
+.day h3{
+
+    color:#b8860b;
+    margin-bottom:10px;
+
+}
+
+button{
+
+    background:#f7df1e;
+    color:#222;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:10px;
+    font-weight:bold;
+
+}
+
+button:hover{
+
+    background:#f0c419;
+
+}
+
+.lesson{
+
+    display:none;
+    margin-top:15px;
+    background:#111;
+    color:#00ff88;
+    padding:20px;
+    border-radius:10px;
+
+}
+
+.lesson h4{
+
+    color:white;
+    margin-bottom:10px;
+
+}
+
+pre{
+
+    background:#000;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+
+}
+
+.footer{
+
+    text-align:center;
+    padding:30px;
+    background:#222;
+    color:white;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>⚡ JavaScript Masterclass</h1>
+
+<p>
+Learn JavaScript from Beginner to Advanced
+</p>
+
+</header>
+
+<div class="container">
+
+<!-- WEEK 1 -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+Week 1 : JavaScript Basics
+<span>+</span>
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Introduction to JavaScript</h3>
+
+<p>
+Learn what JavaScript is and how it makes websites interactive.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>What is JavaScript?</h4>
+
+<p>
+JavaScript is a programming language used to create dynamic and interactive web pages.
+</p>
+
+<h4>Example:</h4>
+
+<pre>
+
+&lt;script&gt;
+
+alert("Hello World");
+
+&lt;/script&gt;
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Variables and Data Types</h3>
+
+<p>
+Learn variables, strings, numbers, booleans and constants.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Variables</h4>
+
+<pre>
+
+let name = "John";
+
+const age = 22;
+
+let isStudent = true;
+
+console.log(name);
+
+</pre>
+
+</div>
+
+</div>
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : JavaScript Operators</h3>
+
+<p>
+Learn arithmetic, comparison and logical operators in JavaScript.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Operators Example</h4>
+
+<p>
+Operators are used to perform operations on values and variables.
+</p>
+
+<pre>
+
+let a = 10;
+
+let b = 5;
+
+console.log(a + b);
+
+console.log(a > b);
+
+console.log(a == b);
+
+console.log(a != b);
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Conditional Statements</h3>
+
+<p>
+Learn decision making using if, else and switch statements.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>If Else Example</h4>
+
+<pre>
+
+let age = 18;
+
+if(age >= 18){
+
+console.log("Eligible to Vote");
+
+}
+
+else{
+
+console.log("Not Eligible");
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==================== WEEK 2 ==================== -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 2 : JavaScript Functions
+
+<span>+</span>
+
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Loops</h3>
+
+<p>
+Learn for, while and do-while loops.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>For Loop Example</h4>
+
+<pre>
+
+for(let i=1;i<=5;i++){
+
+console.log(i);
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Functions</h3>
+
+<p>
+Learn how to create reusable functions in JavaScript.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Function Example</h4>
+
+<pre>
+
+function greet(name){
+
+return "Hello " + name;
+
+}
+
+console.log(greet("John"));
+
+</pre>
+
+</div>
+
+</div>
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : Arrays</h3>
+
+<p>
+Learn how to store multiple values using JavaScript arrays.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Array Example</h4>
+
+<p>
+Arrays store multiple values in a single variable.
+</p>
+
+<pre>
+
+let fruits = ["Apple","Mango","Orange"];
+
+console.log(fruits);
+
+console.log(fruits[0]);
+
+fruits.push("Banana");
+
+console.log(fruits);
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Objects</h3>
+
+<p>
+Learn how to create and use JavaScript objects.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Object Example</h4>
+
+<pre>
+
+let student = {
+
+name:"John",
+
+age:20,
+
+course:"JavaScript"
+
+};
+
+console.log(student.name);
+
+console.log(student.age);
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==================== WEEK 3 ==================== -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 3 : Advanced JavaScript
+
+<span>+</span>
+
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : DOM Manipulation</h3>
+
+<p>
+Learn how to access and modify HTML elements using JavaScript.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>DOM Example</h4>
+
+<pre>
+
+document.getElementById("demo").innerHTML =
+
+"Welcome to JavaScript";
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Events</h3>
+
+<p>
+Learn how JavaScript responds to user actions.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Click Event Example</h4>
+
+<pre>
+
+<button onclick="showMessage()">
+
+Click Me
+
+</button>
+
+<script>
+
+function showMessage(){
+
+alert("Button Clicked!");
+
+}
+
+</script>
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : ES6 Features</h3>
+
+<p>
+Learn modern JavaScript features like Arrow Functions and Template Literals.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Arrow Function Example</h4>
+
+<pre>
+
+const add = (a,b) => a+b;
+
+console.log(add(5,10));
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Mini Project - Counter App</h3>
+
+<p>
+Build a simple counter application using JavaScript.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Counter Example</h4>
+
+<pre>
+
+let count = 0;
+
+function increase(){
+
+count++;
+
+document.getElementById("count").innerHTML = count;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<h3>
+
+Code Classroom 🚀
+
+</h3>
+
+<p>
+
+Practice • Learn • Build
+
+</p>
+
+</footer>
+
+<script>
+
+function toggleWeek(element){
+
+let days = element.nextElementSibling;
+
+if(days.style.display==="block"){
+
+days.style.display="none";
+
+element.querySelector("span").innerHTML="+";
+
+}
+
+else{
+
+days.style.display="block";
+
+element.querySelector("span").innerHTML="-";
+
+}
+
+}
+
+function showLesson(button){
+
+let lesson = button.nextElementSibling;
+
+if(lesson.style.display==="block"){
+
+lesson.style.display="none";
+
+button.innerHTML="Explore Lesson";
+
+}
+
+else{
+
+lesson.style.display="block";
+
+button.innerHTML="Hide Lesson";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

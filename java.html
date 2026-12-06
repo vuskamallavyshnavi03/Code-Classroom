@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Java Masterclass | Code Classroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* HEADER */
+
+.header{
+
+    background:linear-gradient(135deg,#ff7a00,#ffb347);
+    color:white;
+    padding:40px;
+    text-align:center;
+
+}
+
+.header h1{
+
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+.header p{
+
+    font-size:18px;
+
+}
+
+/* COURSE CONTAINER */
+
+.container{
+
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+
+}
+
+/* WEEK CARD */
+
+.week{
+
+    background:white;
+    margin-bottom:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    overflow:hidden;
+
+}
+
+.week-title{
+
+    padding:22px;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    font-size:22px;
+    display:flex;
+    justify-content:space-between;
+
+}
+
+.days{
+
+    display:none;
+    padding:20px;
+
+}
+
+/* DAY CARD */
+
+.day{
+
+    background:#fff7ed;
+    border-left:6px solid #ff7a00;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+
+}
+
+.day h3{
+
+    color:#e65c00;
+    margin-bottom:10px;
+
+}
+
+button{
+
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:10px;
+
+}
+
+button:hover{
+
+    background:#e65c00;
+
+}
+
+.lesson{
+
+    display:none;
+    margin-top:15px;
+    background:#111;
+    color:#00ff88;
+    padding:20px;
+    border-radius:10px;
+
+}
+
+.lesson h4{
+
+    color:white;
+    margin-bottom:10px;
+
+}
+
+pre{
+
+    background:#000;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+
+}
+
+.footer{
+
+    text-align:center;
+    padding:30px;
+    background:#222;
+    color:white;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>☕ Java Masterclass</h1>
+
+<p>
+Learn Java from Beginner to Advanced
+</p>
+
+</header>
+
+<div class="container">
+
+<!-- ==================== WEEK 1 ==================== -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 1 : Java Fundamentals
+
+<span>+</span>
+
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Introduction to Java</h3>
+
+<p>
+Learn what Java is, its history, features and applications.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>What is Java?</h4>
+
+<p>
+
+Java is a high-level, object-oriented programming language developed by Sun Microsystems.
+It follows the principle <b>Write Once, Run Anywhere (WORA)</b>.
+
+</p>
+
+<h4>Hello World Program</h4>
+
+<pre>
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        System.out.println("Hello Java");
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Variables and Data Types</h3>
+
+<p>
+Learn variables, identifiers and primitive data types.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Primitive Data Types</h4>
+
+<p>
+
+Java provides 8 primitive data types:
+
+int
+
+double
+
+float
+
+char
+
+boolean
+
+byte
+
+short
+
+long
+
+</p>
+
+<h4>Example</h4>
+
+<pre>
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        int age = 20;
+
+        double salary = 50000.50;
+
+        char grade = 'A';
+
+        boolean pass = true;
+
+        System.out.println(age);
+        System.out.println(salary);
+        System.out.println(grade);
+        System.out.println(pass);
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : Operators</h3>
+
+<p>
+Learn Arithmetic, Relational, Logical and Assignment operators in Java.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Arithmetic Operators</h4>
+
+<p>
+Arithmetic operators perform mathematical calculations.
+</p>
+
+<pre>
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        int a = 20;
+        int b = 10;
+
+        System.out.println("Addition : " + (a+b));
+        System.out.println("Subtraction : " + (a-b));
+        System.out.println("Multiplication : " + (a*b));
+        System.out.println("Division : " + (a/b));
+        System.out.println("Modulus : " + (a%b));
+
+    }
+
+}
+
+</pre>
+
+<h4>Relational Operators</h4>
+
+<pre>
+
+System.out.println(a > b);
+System.out.println(a < b);
+System.out.println(a == b);
+System.out.println(a != b);
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Decision Making (if-else)</h3>
+
+<p>
+Learn conditional statements using if, else and else-if.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>If Else Example</h4>
+
+<pre>
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        int marks = 78;
+
+        if(marks >= 35){
+
+            System.out.println("Pass");
+
+        }
+        else{
+
+            System.out.println("Fail");
+
+        }
+
+    }
+
+}
+
+</pre>
+
+<h4>Else If Example</h4>
+
+<pre>
+
+int marks = 85;
+
+if(marks >= 90){
+
+    System.out.println("Grade A");
+
+}
+else if(marks >= 75){
+
+    System.out.println("Grade B");
+
+}
+else{
+
+    System.out.println("Grade C");
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==================== WEEK 2 ==================== -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 2 : Object-Oriented Programming
+
+<span>+</span>
+
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Classes and Objects</h3>
+
+<p>
+Learn how classes and objects work in Java.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Class Example</h4>
+
+<p>
+A class is a blueprint for creating objects.
+</p>
+
+<pre>
+
+class Student{
+
+    String name = "Rahul";
+
+}
+
+public class Main{
+
+    public static void main(String[] args){
+
+        Student s = new Student();
+
+        System.out.println(s.name);
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Constructors</h3>
+
+<p>
+Learn default and parameterized constructors.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Constructor Example</h4>
+
+<pre>
+
+class Student{
+
+    Student(){
+
+        System.out.println("Constructor Called");
+
+    }
+
+}
+
+public class Main{
+
+    public static void main(String[] args){
+
+        Student s = new Student();
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : Inheritance</h3>
+
+<p>
+Learn how one class can inherit properties and methods from another class.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Inheritance Example</h4>
+
+<p>
+Inheritance allows code reusability using the <b>extends</b> keyword.
+</p>
+
+<pre>
+
+class Animal{
+
+    void sound(){
+
+        System.out.println("Animal makes sound");
+
+    }
+
+}
+
+class Dog extends Animal{
+
+    void bark(){
+
+        System.out.println("Dog barks");
+
+    }
+
+}
+
+public class Main{
+
+    public static void main(String[] args){
+
+        Dog d = new Dog();
+
+        d.sound();
+
+        d.bark();
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Polymorphism</h3>
+
+<p>
+Learn method overriding and runtime polymorphism.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Method Overriding</h4>
+
+<pre>
+
+class Animal{
+
+    void sound(){
+
+        System.out.println("Animal Sound");
+
+    }
+
+}
+
+class Dog extends Animal{
+
+    void sound(){
+
+        System.out.println("Dog Barks");
+
+    }
+
+}
+
+public class Main{
+
+    public static void main(String[] args){
+
+        Animal obj = new Dog();
+
+        obj.sound();
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==================== WEEK 3 ==================== -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 3 : Advanced Java
+
+<span>+</span>
+
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Exception Handling</h3>
+
+<p>
+Learn how to handle runtime errors using try-catch blocks.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Try Catch Example</h4>
+
+<pre>
+
+public class Main{
+
+    public static void main(String[] args){
+
+        try{
+
+            int a = 10/0;
+
+        }
+
+        catch(Exception e){
+
+            System.out.println("Exception Handled");
+
+        }
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : File Handling</h3>
+
+<p>
+Learn to create and read files in Java.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Create File Example</h4>
+
+<pre>
+
+import java.io.File;
+
+public class Main{
+
+    public static void main(String[] args){
+
+        File file = new File("sample.txt");
+
+        System.out.println(file.getName());
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : Collections Framework</h3>
+
+<p>
+Learn ArrayList, LinkedList and HashMap.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>ArrayList Example</h4>
+
+<pre>
+
+import java.util.*;
+
+public class Main{
+
+    public static void main(String[] args){
+
+        ArrayList<String> list = new ArrayList<>();
+
+        list.add("Java");
+
+        list.add("Python");
+
+        list.add("C++");
+
+        System.out.println(list);
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Multithreading</h3>
+
+<p>
+Learn how multiple threads execute simultaneously.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Thread Example</h4>
+
+<pre>
+
+class MyThread extends Thread{
+
+    public void run(){
+
+        System.out.println("Thread Running");
+
+    }
+
+}
+
+public class Main{
+
+    public static void main(String[] args){
+
+        MyThread t = new MyThread();
+
+        t.start();
+
+    }
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<h3>Code Classroom 🚀</h3>
+
+<p>
+Practice • Learn • Build
+</p>
+
+</footer>
+
+<script>
+
+function toggleWeek(element){
+
+let days = element.nextElementSibling;
+
+if(days.style.display==="block"){
+
+days.style.display="none";
+
+element.querySelector("span").innerHTML="+";
+
+}
+
+else{
+
+days.style.display="block";
+
+element.querySelector("span").innerHTML="-";
+
+}
+
+}
+
+function showLesson(button){
+
+let lesson = button.nextElementSibling;
+
+if(lesson.style.display==="block"){
+
+lesson.style.display="none";
+
+button.innerHTML="Explore Lesson";
+
+}
+
+else{
+
+lesson.style.display="block";
+
+button.innerHTML="Hide Lesson";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

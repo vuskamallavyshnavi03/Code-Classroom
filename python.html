@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Python Masterclass | Code Classroom</title>
+
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+
+body{
+
+    background:#f5f7fb;
+    color:#222;
+
+}
+
+
+
+/* HEADER */
+
+
+.header{
+
+    background:linear-gradient(135deg,#3776AB,#FFD43B);
+    color:white;
+    padding:40px;
+    text-align:center;
+
+}
+
+
+
+.header h1{
+
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+
+
+.header p{
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* COURSE CONTAINER */
+
+
+.container{
+
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+
+}
+
+
+
+
+
+/* WEEK CARD */
+
+
+.week{
+
+    background:white;
+    margin-bottom:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    overflow:hidden;
+
+}
+
+
+
+
+
+.week-title{
+
+    padding:22px;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    font-size:22px;
+    display:flex;
+    justify-content:space-between;
+
+}
+
+
+
+
+
+.days{
+
+    display:none;
+    padding:20px;
+
+}
+
+
+
+
+
+/* DAY CARD */
+
+
+.day{
+
+
+    background:#fffbea;
+
+    border-left:6px solid #3776AB;
+
+    padding:20px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+
+}
+
+
+
+
+
+.day h3{
+
+    color:#3776AB;
+
+    margin-bottom:10px;
+
+}
+
+
+
+
+
+button{
+
+
+    background:#3776AB;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    margin-top:10px;
+
+
+}
+
+
+
+
+
+button:hover{
+
+
+    background:#2b5d85;
+
+
+}
+
+
+
+
+
+
+/* LESSON CONTENT */
+
+
+.lesson{
+
+
+    display:none;
+
+    margin-top:15px;
+
+    background:#111;
+
+    color:#00ff88;
+
+    padding:20px;
+
+    border-radius:10px;
+
+
+}
+
+
+
+
+
+.lesson h4{
+
+
+    color:white;
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+
+
+pre{
+
+
+    background:#000;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    overflow:auto;
+
+
+}
+
+
+
+
+.footer{
+
+
+    text-align:center;
+
+    padding:30px;
+
+    background:#222;
+
+    color:white;
+
+
+}
+
+
+
+
+
+</style>
+
+
+</head>
+
+
+
+
+<body>
+
+
+
+
+<header class="header">
+
+
+<h1>🐍 Python Masterclass</h1>
+
+
+<p>
+Learn Python Programming from Beginner to Advanced
+</p>
+
+
+</header>
+
+
+
+
+
+
+<div class="container">
+
+
+
+
+
+<!-- WEEK 1 -->
+
+
+
+<div class="week">
+
+
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 1 : Python Foundations
+
+<span>+</span>
+
+</div>
+
+
+
+
+
+<div class="days">
+
+
+
+
+
+<div class="day">
+
+
+
+<h3>
+Day 1 : Introduction to Python
+</h3>
+
+
+
+<p>
+Learn what Python is, its features and how to write your first Python program.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+<div class="lesson">
+
+
+
+<h4>
+What is Python?
+</h4>
+
+
+
+<p>
+
+Python is a high-level programming language known for its simplicity and wide usage in web development, AI, automation and data science.
+
+</p>
+
+
+
+
+<h4>
+Example:
+</h4>
+
+
+
+<pre>
+
+print("Hello World")
+
+
+</pre>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="day">
+
+
+<h3>
+Day 2 : Variables & Data Types
+</h3>
+
+
+
+<p>
+Learn variables, numbers, strings, lists and different Python data types.
+</p>
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Variables Example
+</h4>
+
+
+
+<pre>
+
+
+name = "Python"
+
+age = 25
+
+marks = 95.5
+
+
+print(name)
+
+print(age)
+
+print(marks)
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- WEEK 2 -->
+
+
+
+<div class="week">
+
+
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+
+Week 2 : Python Programming Concepts
+
+
+<span>+</span>
+
+
+</div>
+
+
+
+
+
+<div class="days">
+
+
+
+
+
+<div class="day">
+
+
+
+<h3>
+Day 1 : Operators in Python
+</h3>
+
+
+
+<p>
+Learn arithmetic, comparison and logical operators in Python.
+</p>
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+<div class="lesson">
+
+
+<h4>
+Operators Example
+</h4>
+
+
+
+<pre>
+
+
+a = 10
+
+b = 5
+
+
+print(a+b)
+
+print(a>b)
+
+print(a==b)
+
+
+</pre>
+
+
+</div>
+
+
+
+</div>
+<!-- DAY 2 -->
+
+
+<div class="day">
+
+
+<h3>
+Day 2 : Conditional Statements
+</h3>
+
+
+<p>
+Learn decision making using if, elif and else statements in Python.
+</p>
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+If Else Example
+</h4>
+
+
+
+<pre>
+
+
+age = 18
+
+
+if age >= 18:
+
+    print("Eligible to Vote")
+
+
+else:
+
+    print("Not Eligible")
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- DAY 3 -->
+
+
+<div class="day">
+
+
+<h3>
+Day 3 : Loops in Python
+</h3>
+
+
+<p>
+Learn for loop and while loop to execute repeated tasks.
+</p>
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+For Loop Example
+</h4>
+
+
+
+<pre>
+
+
+for i in range(1,6):
+
+    print(i)
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ================= WEEK 3 ================= -->
+
+
+
+<div class="week">
+
+
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+
+Week 3 : Python Core Concepts
+
+
+<span>+</span>
+
+
+</div>
+
+
+
+
+
+
+<div class="days">
+
+
+
+
+
+
+<!-- DAY 1 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 1 : Functions in Python
+</h3>
+
+
+
+<p>
+Learn how to create reusable functions in Python.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Function Example
+</h4>
+
+
+
+<pre>
+
+
+def greet():
+
+    print("Welcome to Python")
+
+
+greet()
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- DAY 2 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 2 : Lists in Python
+</h3>
+
+
+
+<p>
+Learn list creation, indexing and list methods.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+List Example
+</h4>
+
+
+
+<pre>
+
+
+numbers = [10,20,30,40]
+
+
+print(numbers[0])
+
+
+numbers.append(50)
+
+
+print(numbers)
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- DAY 3 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 3 : Tuples and Sets
+</h3>
+
+
+
+<p>
+Learn immutable tuples and unique collection sets.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Tuple and Set Example
+</h4>
+
+
+
+<pre>
+
+
+numbers = (1,2,3,4)
+
+
+values = {10,20,30}
+
+
+print(numbers)
+
+print(values)
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- DAY 4 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 4 : Dictionaries
+</h3>
+
+
+
+<p>
+Learn storing data using key-value pairs.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Dictionary Example
+</h4>
+
+
+
+<pre>
+
+
+student = {
+
+
+"name":"John",
+
+
+"age":20,
+
+
+"course":"Python"
+
+
+}
+
+
+print(student["name"])
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+<!-- ================= WEEK 4 ================= -->
+
+
+<div class="week">
+
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+
+Week 4 : Advanced Python & Mini Project
+
+
+<span>+</span>
+
+
+</div>
+
+
+
+
+<div class="days">
+
+
+
+
+
+
+<!-- DAY 1 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 1 : Object Oriented Programming (OOP)
+</h3>
+
+
+
+<p>
+Learn classes, objects, constructors and inheritance in Python.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Class and Object Example
+</h4>
+
+
+
+<pre>
+
+
+class Student:
+
+
+    def __init__(self,name):
+
+        self.name=name
+
+
+
+student1 = Student("Alex")
+
+
+print(student1.name)
+
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- DAY 2 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 2 : Exception Handling
+</h3>
+
+
+
+<p>
+Learn how to handle errors using try and except blocks.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Try Except Example
+</h4>
+
+
+
+<pre>
+
+
+try:
+
+
+    result = 10/0
+
+
+
+except:
+
+
+    print("Cannot divide by zero")
+
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- DAY 3 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 3 : File Handling
+</h3>
+
+
+
+<p>
+Learn reading and writing files using Python.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+File Writing Example
+</h4>
+
+
+
+<pre>
+
+
+file = open("data.txt","w")
+
+
+file.write("Hello Python")
+
+
+file.close()
+
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- DAY 4 -->
+
+
+
+<div class="day">
+
+
+<h3>
+Day 4 : Mini Project - Student Management System
+</h3>
+
+
+
+<p>
+Build a Python project using functions, lists and file handling.
+</p>
+
+
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+
+
+
+<div class="lesson">
+
+
+<h4>
+Project Features
+</h4>
+
+
+
+<pre>
+
+
+1. Add Student Details
+
+
+2. Display Student Records
+
+
+3. Search Student
+
+
+4. Update Student Data
+
+
+5. Save Data Into File
+
+
+
+Concepts Used:
+
+
+✔ Variables
+
+
+✔ Functions
+
+
+✔ Lists
+
+
+✔ Dictionaries
+
+
+✔ OOP
+
+
+✔ File Handling
+
+
+
+</pre>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<footer class="footer">
+
+
+<h3>
+Code Classroom 🚀
+</h3>
+
+
+
+<p>
+Practice • Learn • Build
+</p>
+
+
+
+</footer>
+
+
+
+
+
+
+
+<script>
+
+
+
+function toggleWeek(element){
+
+
+let days = element.nextElementSibling;
+
+
+
+if(days.style.display==="block"){
+
+
+days.style.display="none";
+
+
+element.querySelector("span").innerHTML="+";
+
+
+}
+
+
+else{
+
+
+days.style.display="block";
+
+
+element.querySelector("span").innerHTML="-";
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+function showLesson(button){
+
+
+
+let lesson = button.nextElementSibling;
+
+
+
+
+if(lesson.style.display==="block"){
+
+
+
+lesson.style.display="none";
+
+
+button.innerHTML="Explore Lesson";
+
+
+
+}
+
+
+else{
+
+
+lesson.style.display="block";
+
+
+button.innerHTML="Hide Lesson";
+
+
+
+}
+
+
+
+}
+
+
+
+</script>
+
+
+
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>C Language Masterclass | Code Classroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* HEADER */
+
+.header{
+
+    background:linear-gradient(135deg,#00599C,#4DA3FF);
+    color:white;
+    padding:40px;
+    text-align:center;
+
+}
+
+.header h1{
+
+    font-size:42px;
+    margin-bottom:10px;
+
+}
+
+.header p{
+
+    font-size:18px;
+
+}
+
+/* COURSE CONTAINER */
+
+.container{
+
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+
+}
+
+/* WEEK CARD */
+
+.week{
+
+    background:white;
+    margin-bottom:25px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    overflow:hidden;
+
+}
+
+.week-title{
+
+    padding:22px;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    font-size:22px;
+    display:flex;
+    justify-content:space-between;
+
+}
+
+.days{
+
+    display:none;
+    padding:20px;
+
+}
+
+/* DAY CARD */
+
+.day{
+
+    background:#eef6ff;
+    border-left:6px solid #00599C;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+
+}
+
+.day h3{
+
+    color:#00599C;
+    margin-bottom:10px;
+
+}
+
+button{
+
+    background:#00599C;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:10px;
+
+}
+
+button:hover{
+
+    background:#003f73;
+
+}
+
+.lesson{
+
+    display:none;
+    margin-top:15px;
+    background:#111;
+    color:#00ff88;
+    padding:20px;
+    border-radius:10px;
+
+}
+
+.lesson h4{
+
+    color:white;
+    margin-bottom:10px;
+
+}
+
+pre{
+
+    background:#000;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+
+}
+
+.footer{
+
+    text-align:center;
+    padding:30px;
+    background:#222;
+    color:white;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>💻 C Language Masterclass</h1>
+
+<p>
+Learn C Programming from Beginner to Advanced
+</p>
+
+</header>
+
+<div class="container">
+
+<!-- WEEK 1 -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+Week 1 : C Programming Basics
+<span>+</span>
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Introduction to C</h3>
+
+<p>
+Learn what C programming is and how to write your first C program.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>First C Program</h4>
+
+<p>
+C is a powerful programming language used for system and application development.
+</p>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+printf("Hello World");
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Variables & Data Types</h3>
+
+<p>
+Learn variables, constants and different data types in C.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Variables Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+int age=20;
+
+float marks=89.5;
+
+char grade='A';
+
+printf("%d",age);
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : Operators</h3>
+
+<p>
+Learn arithmetic, relational, logical and assignment operators in C.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Operators Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+int a=10,b=5;
+
+printf("%d\n",a+b);
+
+printf("%d\n",a>b);
+
+printf("%d\n",a==b);
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Conditional Statements</h3>
+
+<p>
+Learn decision making using if, else and switch statements.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>If Else Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+int age=18;
+
+if(age>=18){
+
+printf("Eligible to Vote");
+
+}
+
+else{
+
+printf("Not Eligible");
+
+}
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==================== WEEK 2 ==================== -->
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 2 : C Programming Concepts
+
+<span>+</span>
+
+</div>
+
+<div class="days">
+
+<!-- DAY 1 -->
+
+<div class="day">
+
+<h3>Day 1 : Loops</h3>
+
+<p>
+Learn for, while and do-while loops in C.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>For Loop Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+for(int i=1;i<=5;i++){
+
+printf("%d\n",i);
+
+}
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+<!-- DAY 2 -->
+
+<div class="day">
+
+<h3>Day 2 : Functions</h3>
+
+<p>
+Learn how to create and call functions in C.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Function Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+void greet(){
+
+printf("Welcome to C");
+
+}
+
+int main(){
+
+greet();
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+<!-- DAY 3 -->
+
+<div class="day">
+
+<h3>Day 3 : Arrays</h3>
+
+<p>
+Learn one-dimensional and multi-dimensional arrays in C programming.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Array Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+int numbers[5]={10,20,30,40,50};
+
+for(int i=0;i<5;i++){
+
+printf("%d\n",numbers[i]);
+
+}
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+
+<!-- DAY 4 -->
+
+<div class="day">
+
+<h3>Day 4 : Pointers</h3>
+
+<p>
+Understand memory addresses, pointers and their usage in C.
+</p>
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+<div class="lesson">
+
+<h4>Pointer Example</h4>
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+int main(){
+
+int value=10;
+
+int *ptr=&value;
+
+printf("%d\n",*ptr);
+
+return 0;
+
+}
+
+</pre>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<!-- ==================== WEEK 3 ==================== -->
+
+
+<div class="week">
+
+<div class="week-title" onclick="toggleWeek(this)">
+
+Week 3 : Advanced C Programming
+
+<span>+</span>
+
+</div>
+
+
+<div class="days">
+
+
+<!-- DAY 1 -->
+
+
+<div class="day">
+
+<h3>Day 1 : Structures</h3>
+
+<p>
+Learn how to store different types of data using structures.
+</p>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>Structure Example</h4>
+
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+
+struct Student{
+
+int id;
+char name[20];
+
+};
+
+
+int main(){
+
+struct Student s1;
+
+s1.id=101;
+
+printf("%d",s1.id);
+
+return 0;
+
+}
+
+</pre>
+
+
+</div>
+
+</div>
+
+
+
+<!-- DAY 2 -->
+
+
+<div class="day">
+
+<h3>Day 2 : File Handling</h3>
+
+<p>
+Learn reading and writing data into files using C.
+</p>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>File Writing Example</h4>
+
+
+<pre>
+
+#include &lt;stdio.h&gt;
+
+
+int main(){
+
+FILE *file;
+
+file=fopen("data.txt","w");
+
+
+fprintf(file,"Hello C");
+
+
+fclose(file);
+
+
+return 0;
+
+}
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+<!-- DAY 3 -->
+
+
+<div class="day">
+
+<h3>Day 3 : Dynamic Memory Allocation</h3>
+
+<p>
+Learn malloc(), calloc(), realloc() and free() functions.
+</p>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>Malloc Example</h4>
+
+
+<pre>
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+
+int main(){
+
+int *ptr;
+
+
+ptr=(int*)malloc(sizeof(int));
+
+
+*ptr=100;
+
+
+printf("%d",*ptr);
+
+
+free(ptr);
+
+
+return 0;
+
+}
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+
+<!-- DAY 4 -->
+
+
+<div class="day">
+
+<h3>Day 4 : Mini Project - Student Management System</h3>
+
+
+<p>
+Build a simple project using structures, arrays and file handling.
+</p>
+
+
+<button onclick="showLesson(this)">
+Explore Lesson
+</button>
+
+
+<div class="lesson">
+
+
+<h4>Project Features</h4>
+
+
+<pre>
+
+1. Add Student Details
+
+2. Display Student Records
+
+3. Search Student
+
+4. Store Data Using Files
+
+5. Update Records
+
+
+Concepts Used:
+
+✔ Structures
+
+✔ Arrays
+
+✔ Functions
+
+✔ File Handling
+
+
+</pre>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<!-- FOOTER -->
+
+
+<footer class="footer">
+
+
+<h3>
+🚀 Complete C Language Masterclass
+</h3>
+
+
+<p>
+From Beginner Basics to Advanced Programming Concepts
+</p>
+
+
+<p>
+© 2026 Code Classroom
+</p>
+
+
+</footer>
+
+
+
+<script>
+
+
+function toggleWeek(element){
+
+
+let days = element.nextElementSibling;
+
+
+let icon = element.querySelector("span");
+
+
+
+if(days.style.display==="block"){
+
+
+days.style.display="none";
+
+icon.innerHTML="+";
+
+
+}
+
+else{
+
+
+days.style.display="block";
+
+icon.innerHTML="-";
+
+
+}
+
+
+}
+
+
+
+function showLesson(button){
+
+
+let lesson = button.nextElementSibling;
+
+
+if(lesson.style.display==="block"){
+
+
+lesson.style.display="none";
+
+
+button.innerHTML="Explore Lesson";
+
+
+}
+
+else{
+
+
+lesson.style.display="block";
+
+
+button.innerHTML="Hide Lesson";
+
+
+}
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
