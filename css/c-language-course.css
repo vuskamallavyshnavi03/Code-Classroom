@@ -1,0 +1,486 @@
+/* =====================================================
+   CODE CLASSROOM - C LANGUAGE COURSE CSS
+===================================================== */
+
+
+/* GLOBAL RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:"Poppins",Arial,sans-serif;
+    background:#f4f7fb;
+    color:#222;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+
+.header{
+
+    background:linear-gradient(
+        135deg,
+        #00599C,
+        #4DA3FF
+    );
+
+    padding:60px 20px;
+    text-align:center;
+    color:white;
+
+}
+
+
+.header h1{
+
+    font-size:45px;
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+
+.header p{
+
+    font-size:20px;
+    opacity:0.9;
+
+}
+
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+
+}
+
+
+
+/* =====================================================
+   WEEK SECTION
+===================================================== */
+
+
+.week{
+
+    background:white;
+    margin-bottom:30px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+
+}
+
+
+.week:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+.week-title{
+
+
+    background:#202020;
+
+    color:white;
+
+    padding:25px;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+}
+
+
+
+.week-title span{
+
+    font-size:30px;
+
+    color:#4DA3FF;
+
+}
+
+
+
+/* =====================================================
+   DAYS CONTAINER
+===================================================== */
+
+
+.days{
+
+    padding:25px;
+
+}
+
+
+
+/* =====================================================
+   DAY CARD
+===================================================== */
+
+
+.day{
+
+    background:
+    linear-gradient(
+    135deg,
+    #eaf4ff,
+    #ffffff
+    );
+
+
+    border-left:
+    6px solid #00599C;
+
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+.day:hover{
+
+    transform:scale(1.02);
+
+    box-shadow:
+    0 8px 20px rgba(0,89,156,0.15);
+
+}
+
+
+
+.day h3{
+
+    color:#00599C;
+
+    margin-bottom:12px;
+
+    font-size:22px;
+
+}
+
+
+
+.day p{
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+
+button{
+
+
+    margin-top:15px;
+
+
+    background:
+    linear-gradient(
+    135deg,
+    #00599C,
+    #4DA3FF
+    );
+
+
+    border:none;
+
+
+    color:white;
+
+
+    padding:
+
+    12px 25px;
+
+
+    border-radius:30px;
+
+
+    font-size:16px;
+
+
+    cursor:pointer;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+button:hover{
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:
+    0 8px 20px rgba(0,89,156,0.4);
+
+
+}
+
+
+
+
+/* =====================================================
+   LESSON BOX
+===================================================== */
+
+
+.lesson{
+
+
+    margin-top:20px;
+
+
+    background:#111;
+
+
+    color:#00ff88;
+
+
+    padding:25px;
+
+
+    border-radius:15px;
+
+
+    animation:
+    slideDown 0.4s ease;
+
+
+}
+
+
+
+.lesson h4{
+
+
+    color:white;
+
+    font-size:20px;
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+.lesson p{
+
+    color:#ddd;
+
+    line-height:1.7;
+
+}
+
+
+
+
+/* =====================================================
+   CODE BLOCK
+===================================================== */
+
+
+pre{
+
+
+    margin-top:15px;
+
+
+    background:#000;
+
+
+    color:#00ff88;
+
+
+    padding:20px;
+
+
+    border-radius:12px;
+
+
+    overflow-x:auto;
+
+
+    font-size:15px;
+
+
+    line-height:1.6;
+
+
+}
+
+
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+
+.footer{
+
+
+    background:#202020;
+
+
+    color:white;
+
+
+    text-align:center;
+
+
+    padding:35px;
+
+
+}
+
+
+
+.footer h3{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+
+@keyframes slideDown{
+
+
+from{
+
+    opacity:0;
+
+    transform:translateY(-20px);
+
+}
+
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+
+@media(max-width:768px){
+
+
+.header h1{
+
+    font-size:32px;
+
+}
+
+
+.header p{
+
+    font-size:16px;
+
+}
+
+
+.container{
+
+    width:95%;
+
+}
+
+
+.week-title{
+
+    font-size:18px;
+
+}
+
+
+.day{
+
+    padding:18px;
+
+}
+
+
+}

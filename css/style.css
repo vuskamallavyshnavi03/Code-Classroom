@@ -1,0 +1,5588 @@
+/* ==================================================
+CODE CLASSROOM
+PLAYFUL • COLORFUL • GLOWING • MODERN DESIGN
+================================================== */
+
+/* =========================
+
+1. GOOGLE FONT
+   ========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap");
+
+/* =========================
+2. ROOT COLORS
+========================= */
+
+:root {
+
+
+--blue: #2563eb;
+--dark-blue: #172554;
+--light-blue: #dbeafe;
+
+--purple: #7c3aed;
+--pink: #ec4899;
+
+--orange: #f97316;
+--yellow: #facc15;
+
+--green: #16a34a;
+--cyan: #06b6d4;
+
+--white: #ffffff;
+--cream: #fffaf2;
+
+--text: #1e293b;
+--light-text: #64748b;
+
+--border: rgba(255, 255, 255, 0.7);
+
+
+}
+
+/* =========================
+3. RESET
+========================= */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+
+scroll-behavior: smooth;
+
+
+}
+
+body {
+
+
+min-height: 100vh;
+
+font-family:
+    "Poppins",
+    sans-serif;
+
+color: var(--text);
+
+overflow-x: hidden;
+
+background:
+
+    radial-gradient(
+        circle at 10% 10%,
+        #dbeafe 0,
+        transparent 25%
+    ),
+
+    radial-gradient(
+        circle at 90% 15%,
+        #fce7f3 0,
+        transparent 25%
+    ),
+
+    radial-gradient(
+        circle at 50% 90%,
+        #fef3c7 0,
+        transparent 30%
+    ),
+
+    #fffaf7;
+
+
+}
+
+body::before {
+
+
+content: "";
+
+width: 450px;
+
+height: 450px;
+
+position: fixed;
+
+top: -180px;
+
+left: -150px;
+
+z-index: -1;
+
+background:
+
+    radial-gradient(
+        circle,
+        rgba(96, 165, 250, 0.35),
+        transparent 70%
+    );
+
+border-radius: 50%;
+
+animation:
+    blobMove
+    12s
+    infinite
+    alternate;
+
+
+}
+
+body::after {
+
+
+content: "";
+
+width: 500px;
+
+height: 500px;
+
+position: fixed;
+
+right: -200px;
+
+bottom: -200px;
+
+z-index: -1;
+
+background:
+
+    radial-gradient(
+        circle,
+        rgba(236, 72, 153, 0.25),
+        transparent 70%
+    );
+
+border-radius: 50%;
+
+animation:
+    blobMove
+    10s
+    infinite
+    alternate-reverse;
+
+
+}
+
+a {
+
+
+color: inherit;
+
+text-decoration: none;
+
+
+}
+
+button,
+input,
+textarea,
+select {
+
+
+font-family: inherit;
+
+
+}
+
+button {
+
+
+cursor: pointer;
+
+
+}
+
+img {
+
+
+max-width: 100%;
+
+
+}
+
+/* =========================
+4. NAVIGATION BAR
+========================= */
+
+.navbar {
+
+
+width: 93%;
+
+max-width: 1250px;
+
+min-height: 82px;
+
+margin:
+    18px
+    auto;
+
+padding:
+    12px
+    22px;
+
+display: flex;
+
+align-items: center;
+
+justify-content:
+    space-between;
+
+gap: 20px;
+
+position: sticky;
+
+top: 12px;
+
+z-index: 1000;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.72
+    );
+
+border:
+
+    1px solid
+
+    rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+
+border-radius: 25px;
+
+box-shadow:
+
+    0 15px 45px
+
+    rgba(
+        59,
+        45,
+        100,
+        0.12
+    );
+
+backdrop-filter:
+
+    blur(20px);
+
+
+}
+
+/* =========================
+5. LOGO
+========================= */
+
+.logo {
+
+
+display: flex;
+
+align-items: center;
+
+gap: 10px;
+
+color: var(--dark-blue);
+
+font-family:
+    "Baloo 2",
+    sans-serif;
+
+font-size: 27px;
+
+font-weight: 800;
+
+
+}
+
+.logo strong {
+
+
+color: var(--orange);
+
+
+}
+
+.logo-icon {
+
+
+width: 50px;
+
+height: 50px;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+color: white;
+
+background:
+
+    linear-gradient(
+        135deg,
+        var(--orange),
+        var(--pink)
+    );
+
+border-radius: 17px;
+
+font-size: 14px;
+
+box-shadow:
+
+    0 10px 25px
+
+    rgba(
+        249,
+        115,
+        22,
+        0.35
+    );
+
+transform:
+    rotate(-7deg);
+
+transition:
+    0.4s;
+
+
+}
+
+.logo:hover
+.logo-icon {
+
+
+transform:
+
+    rotate(8deg)
+
+    scale(1.1);
+
+
+}
+
+/* =========================
+6. NAVIGATION LINKS
+========================= */
+
+.navigation {
+
+
+display: flex;
+
+align-items: center;
+
+gap: 23px;
+
+
+}
+
+.navigation a {
+
+
+color: var(--light-text);
+
+font-size: 13px;
+
+font-weight: 700;
+
+position: relative;
+
+transition:
+    0.3s;
+
+
+}
+
+.navigation a::after {
+
+
+content: "";
+
+width: 0;
+
+height: 3px;
+
+position: absolute;
+
+left: 50%;
+
+bottom: -7px;
+
+background:
+
+    linear-gradient(
+        90deg,
+        var(--orange),
+        var(--pink)
+    );
+
+border-radius: 10px;
+
+transition:
+    0.3s;
+
+
+}
+
+.navigation a:hover {
+
+
+color: var(--purple);
+
+transform:
+    translateY(-2px);
+
+
+}
+
+.navigation a:hover::after {
+
+
+width: 100%;
+
+left: 0;
+
+
+}
+
+.navigation .active {
+
+
+color: var(--purple);
+
+
+}
+
+/* =========================
+7. THEME BUTTON
+========================= */
+
+.theme-button {
+
+
+width: 45px;
+
+height: 45px;
+
+border: none;
+
+border-radius: 50%;
+
+font-size: 18px;
+
+background:
+
+    linear-gradient(
+        135deg,
+        #fef3c7,
+        #fce7f3
+    );
+
+box-shadow:
+
+    0 8px 20px
+
+    rgba(
+        100,
+        80,
+        120,
+        0.15
+    );
+
+transition:
+    0.4s;
+
+
+}
+
+.theme-button:hover {
+
+
+transform:
+
+    rotate(180deg)
+
+    scale(1.12);
+
+
+}
+
+/* =========================
+8. JOIN BUTTON
+========================= */
+
+.register-button {
+
+
+padding:
+    13px
+    21px;
+
+color: white
+!important;
+
+background:
+
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue),
+        var(--cyan)
+    );
+
+background-size:
+    200%;
+
+border-radius:
+    15px;
+
+font-size:
+    13px;
+
+font-weight:
+    700;
+
+box-shadow:
+
+    0 12px 28px
+
+    rgba(
+        37,
+        99,
+        235,
+        0.3
+    );
+
+transition:
+    0.4s;
+
+
+}
+
+.register-button:hover {
+
+
+color: white
+!important;
+
+background-position:
+    right;
+
+transform:
+
+    translateY(-4px)
+
+    scale(1.04);
+
+
+}
+
+/* =========================
+9. HERO SECTION
+========================= */
+
+.hero {
+
+
+width: 92%;
+
+max-width: 1250px;
+
+min-height: 670px;
+
+margin:
+
+    35px
+
+    auto
+
+    80px;
+
+padding:
+
+    50px;
+
+display:
+
+    grid;
+
+grid-template-columns:
+
+    1.05fr
+
+    0.95fr;
+
+align-items:
+
+    center;
+
+gap:
+
+    45px;
+
+position:
+
+    relative;
+
+overflow:
+
+    hidden;
+
+background:
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(
+            255,
+            255,
+            255,
+            0.86
+        ),
+
+        rgba(
+            240,
+            245,
+            255,
+            0.72
+        )
+
+    );
+
+border:
+
+    2px solid
+
+    rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+
+border-radius:
+
+    42px;
+
+box-shadow:
+
+    0 30px 70px
+
+    rgba(
+        64,
+        52,
+        110,
+        0.13
+    );
+
+
+}
+
+.hero::before {
+
+
+content:
+
+    "{ }";
+
+position:
+
+    absolute;
+
+top:
+
+    45px;
+
+right:
+
+    40px;
+
+color:
+
+    rgba(
+        124,
+        58,
+        237,
+        0.1
+    );
+
+font-size:
+
+    100px;
+
+font-weight:
+
+    800;
+
+transform:
+
+    rotate(15deg);
+
+
+}
+
+.hero::after {
+
+
+content:
+
+    "</>";
+
+position:
+
+    absolute;
+
+left:
+
+    42%;
+
+bottom:
+
+    15px;
+
+color:
+
+    rgba(
+        249,
+        115,
+        22,
+        0.1
+    );
+
+font-size:
+
+    75px;
+
+font-weight:
+
+    800;
+
+transform:
+
+    rotate(-10deg);
+
+
+}
+
+/* =========================
+10. HERO TEXT
+========================= */
+
+.hero-content {
+
+
+position:
+
+    relative;
+
+z-index:
+
+    3;
+
+
+}
+
+.welcome-badge {
+
+
+width:
+
+    fit-content;
+
+padding:
+
+    10px
+
+    17px;
+
+margin-bottom:
+
+    24px;
+
+color:
+
+    var(--purple);
+
+background:
+
+    linear-gradient(
+        90deg,
+        #ede9fe,
+        #fce7f3
+    );
+
+border:
+
+    1px solid
+
+    #ddd6fe;
+
+border-radius:
+
+    50px;
+
+font-size:
+
+    12px;
+
+font-weight:
+
+    800;
+
+animation:
+
+    badgePulse
+
+    2.5s
+
+    infinite;
+
+
+}
+
+.hero h1 {
+
+
+color:
+
+    var(--dark-blue);
+
+font-family:
+
+    "Baloo 2",
+
+    sans-serif;
+
+font-size:
+
+    clamp(
+        50px,
+        6vw,
+        78px
+    );
+
+font-weight:
+
+    800;
+
+line-height:
+
+    0.95;
+
+letter-spacing:
+
+    -2px;
+
+
+}
+
+.hero h1 span {
+
+
+color:
+
+    transparent;
+
+background:
+
+    linear-gradient(
+
+        90deg,
+
+        var(--orange),
+
+        var(--pink),
+
+        var(--purple)
+
+    );
+
+background-size:
+
+    200%;
+
+background-clip:
+
+    text;
+
+-webkit-background-clip:
+
+    text;
+
+animation:
+
+    gradientText
+
+    4s
+
+    linear
+
+    infinite;
+
+
+}
+
+.hero-description {
+
+
+max-width:
+
+    560px;
+
+margin:
+
+    25px
+
+    0;
+
+color:
+
+    var(--light-text);
+
+font-size:
+
+    15px;
+
+line-height:
+
+    1.9;
+
+
+}
+
+/* =========================
+11. HERO BUTTONS
+========================= */
+
+.hero-buttons {
+
+
+display:
+
+    flex;
+
+gap:
+
+    15px;
+
+flex-wrap:
+
+    wrap;
+
+
+}
+
+.primary-button,
+
+.secondary-button {
+
+
+min-height:
+
+    54px;
+
+padding:
+
+    15px
+
+    23px;
+
+display:
+
+    inline-flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    center;
+
+border-radius:
+
+    17px;
+
+font-size:
+
+    13px;
+
+font-weight:
+
+    800;
+
+transition:
+
+    0.35s;
+
+
+}
+
+.primary-button {
+
+
+color:
+
+    white;
+
+background:
+
+    linear-gradient(
+
+        135deg,
+
+        var(--orange),
+
+        var(--pink)
+
+    );
+
+box-shadow:
+
+    0 14px 30px
+
+    rgba(
+        236,
+        72,
+        153,
+        0.3
+    );
+
+
+}
+
+.primary-button:hover {
+
+
+color:
+
+    white;
+
+transform:
+
+    translateY(-5px)
+
+    rotate(-1deg);
+
+box-shadow:
+
+    0 22px 38px
+
+    rgba(
+        236,
+        72,
+        153,
+        0.4
+    );
+
+
+}
+
+.secondary-button {
+
+
+color:
+
+    var(--purple);
+
+background:
+
+    white;
+
+border:
+
+    2px solid
+
+    #e9d5ff;
+
+
+}
+
+.secondary-button:hover {
+
+
+transform:
+
+    translateY(-5px);
+
+color:
+
+    white;
+
+background:
+
+    var(--purple);
+
+
+}
+
+/* =========================
+12. HERO STATS
+========================= */
+
+.hero-stats {
+
+
+margin-top:
+
+    38px;
+
+display:
+
+    flex;
+
+gap:
+
+    28px;
+
+flex-wrap:
+
+    wrap;
+
+
+}
+
+.hero-stats div {
+
+
+padding:
+
+    11px
+
+    16px;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.65
+    );
+
+border-radius:
+
+    16px;
+
+border:
+
+    1px solid
+
+    white;
+
+transition:
+
+    0.3s;
+
+
+}
+
+.hero-stats div:hover {
+
+
+transform:
+
+    translateY(-6px)
+
+    rotate(-2deg);
+
+box-shadow:
+
+    0 13px 25px
+
+    rgba(
+        80,
+        60,
+        130,
+        0.13
+    );
+
+
+}
+
+.hero-stats strong {
+
+
+display:
+
+    block;
+
+color:
+
+    var(--purple);
+
+font-size:
+
+    18px;
+
+
+}
+
+.hero-stats span {
+
+
+color:
+
+    var(--light-text);
+
+font-size:
+
+    10px;
+
+
+}
+
+/* =========================
+13. CODE WINDOW
+========================= */
+
+.hero-visual {
+
+
+min-height:
+
+    500px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    center;
+
+position:
+
+    relative;
+
+z-index:
+
+    2;
+
+
+}
+
+.hero-visual::before {
+
+
+content:
+
+    "";
+
+width:
+
+    390px;
+
+height:
+
+    390px;
+
+position:
+
+    absolute;
+
+background:
+
+    conic-gradient(
+
+        from 0deg,
+
+        #60a5fa,
+
+        #c084fc,
+
+        #f472b6,
+
+        #fb923c,
+
+        #60a5fa
+
+    );
+
+border-radius:
+
+    50%;
+
+filter:
+
+    blur(25px);
+
+opacity:
+
+    0.45;
+
+animation:
+
+    spinGlow
+
+    12s
+
+    linear
+
+    infinite;
+
+
+}
+
+.code-window {
+
+
+width:
+
+    min(
+        440px,
+        95%
+    );
+
+position:
+
+    relative;
+
+z-index:
+
+    4;
+
+overflow:
+
+    hidden;
+
+background:
+
+    linear-gradient(
+
+        145deg,
+
+        #111827,
+
+        #1e1b4b
+
+    );
+
+border:
+
+    5px solid
+
+    rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+
+border-radius:
+
+    29px;
+
+box-shadow:
+
+    0 30px 65px
+
+    rgba(
+        35,
+        20,
+        80,
+        0.35
+    );
+
+transform:
+
+    rotate(-4deg);
+
+transition:
+
+    0.4s;
+
+
+}
+
+.code-window:hover {
+
+
+transform:
+
+    rotate(0deg)
+
+    scale(1.04);
+
+
+}
+
+.code-header {
+
+
+height:
+
+    55px;
+
+padding:
+
+    0
+
+    20px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+gap:
+
+    20px;
+
+color:
+
+    #cbd5e1;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+
+}
+
+.code-header p {
+
+
+font-size:
+
+    12px;
+
+
+}
+
+.dots {
+
+
+display:
+
+    flex;
+
+gap:
+
+    8px;
+
+
+}
+
+.dots span {
+
+
+width:
+
+    12px;
+
+height:
+
+    12px;
+
+border-radius:
+
+    50%;
+
+background:
+
+    #fb7185;
+
+
+}
+
+.dots span:nth-child(2) {
+
+
+background:
+
+    #facc15;
+
+
+}
+
+.dots span:nth-child(3) {
+
+
+background:
+
+    #4ade80;
+
+
+}
+
+.code-content {
+
+
+padding:
+
+    42px
+
+    35px;
+
+color:
+
+    #f8fafc;
+
+font-family:
+
+    Consolas,
+
+    monospace;
+
+font-size:
+
+    16px;
+
+line-height:
+
+    2;
+
+
+}
+
+.indent {
+
+
+padding-left:
+
+    30px;
+
+
+}
+
+.purple {
+
+
+color:
+
+    #d8b4fe;
+
+
+}
+
+.blue {
+
+
+color:
+
+    #7dd3fc;
+
+
+}
+
+.green {
+
+
+color:
+
+    #86efac;
+
+
+}
+
+/* =========================
+14. FLOATING CARDS
+========================= */
+
+.floating-card {
+
+
+padding:
+
+    13px
+
+    16px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+gap:
+
+    10px;
+
+position:
+
+    absolute;
+
+z-index:
+
+    8;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+
+border:
+
+    2px solid
+
+    white;
+
+border-radius:
+
+    18px;
+
+box-shadow:
+
+    0 15px 35px
+
+    rgba(
+        50,
+        40,
+        90,
+        0.17
+    );
+
+backdrop-filter:
+
+    blur(10px);
+
+
+}
+
+.python-progress {
+
+
+top:
+
+    15px;
+
+right:
+
+    -10px;
+
+animation:
+
+    floatCard
+
+    4s
+
+    ease-in-out
+
+    infinite;
+
+
+}
+
+.achievement {
+
+
+left:
+
+    -15px;
+
+bottom:
+
+    40px;
+
+animation:
+
+    floatCard
+
+    4.5s
+
+    ease-in-out
+
+    infinite
+
+    reverse;
+
+
+}
+
+.card-emoji {
+
+
+width:
+
+    42px;
+
+height:
+
+    42px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    center;
+
+background:
+
+    linear-gradient(
+        135deg,
+        #dbeafe,
+        #ede9fe
+    );
+
+border-radius:
+
+    13px;
+
+font-size:
+
+    22px;
+
+
+}
+
+.floating-card strong {
+
+
+display:
+
+    block;
+
+color:
+
+    var(--dark-blue);
+
+font-size:
+
+    12px;
+
+
+}
+
+.floating-card small {
+
+
+color:
+
+    var(--light-text);
+
+font-size:
+
+    9px;
+
+
+}
+
+.check {
+
+
+width:
+
+    28px;
+
+height:
+
+    28px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    center;
+
+color:
+
+    white;
+
+background:
+
+    var(--green);
+
+border-radius:
+
+    50%;
+
+
+}
+
+.motivation {
+
+
+padding:
+
+    11px
+
+    17px;
+
+position:
+
+    absolute;
+
+right:
+
+    15px;
+
+bottom:
+
+    0;
+
+z-index:
+
+    9;
+
+color:
+
+    var(--dark-blue);
+
+background:
+
+    linear-gradient(
+        90deg,
+        #fef3c7,
+        #ffedd5
+    );
+
+border:
+
+    2px solid
+
+    white;
+
+border-radius:
+
+    40px;
+
+font-size:
+
+    11px;
+
+font-weight:
+
+    800;
+
+transform:
+
+    rotate(4deg);
+
+
+}
+
+/* =========================
+15. SECTION TITLE
+========================= */
+
+.courses-section,
+
+.features-section {
+
+
+padding:
+
+    100px
+
+    5%;
+
+
+}
+
+.section-title {
+
+
+max-width:
+
+    750px;
+
+margin:
+
+    0
+
+    auto
+
+    50px;
+
+text-align:
+
+    center;
+
+
+}
+
+.section-title > span {
+
+
+padding:
+
+    8px
+
+    15px;
+
+display:
+
+    inline-block;
+
+color:
+
+    var(--pink);
+
+background:
+
+    #fce7f3;
+
+border-radius:
+
+    40px;
+
+font-size:
+
+    10px;
+
+font-weight:
+
+    800;
+
+letter-spacing:
+
+    2px;
+
+
+}
+
+.section-title h2 {
+
+
+margin:
+
+    17px
+
+    0;
+
+color:
+
+    var(--dark-blue);
+
+font-family:
+
+    "Baloo 2",
+
+    sans-serif;
+
+font-size:
+
+    clamp(
+        39px,
+        5vw,
+        58px
+    );
+
+line-height:
+
+    1;
+
+
+}
+
+.section-title h2 strong {
+
+
+color:
+
+    var(--purple);
+
+
+}
+
+.section-title p {
+
+
+color:
+
+    var(--light-text);
+
+font-size:
+
+    14px;
+
+line-height:
+
+    1.8;
+
+
+}
+
+/* =========================
+16. COURSE CARDS
+========================= */
+
+.courses-section {
+
+
+background:
+
+    linear-gradient(
+
+        180deg,
+
+        transparent,
+
+        rgba(
+            255,
+            255,
+            255,
+            0.9
+        )
+
+    );
+
+
+}
+
+.course-grid {
+
+
+width:
+
+    min(
+        1200px,
+        100%
+    );
+
+margin:
+
+    auto;
+
+display:
+
+    grid;
+
+grid-template-columns:
+
+    repeat(
+        3,
+        1fr
+    );
+
+gap:
+
+    25px;
+
+
+}
+
+.course-card {
+
+
+min-height:
+
+    365px;
+
+padding:
+
+    27px;
+
+display:
+
+    flex;
+
+flex-direction:
+
+    column;
+
+position:
+
+    relative;
+
+overflow:
+
+    hidden;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.8
+    );
+
+border:
+
+    2px solid
+
+    rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+
+border-radius:
+
+    29px;
+
+box-shadow:
+
+    0 14px 35px
+
+    rgba(
+        70,
+        55,
+        110,
+        0.1
+    );
+
+transition:
+
+    0.4s;
+
+
+}
+
+.course-card::before {
+
+
+content:
+
+    "";
+
+width:
+
+    140px;
+
+height:
+
+    140px;
+
+position:
+
+    absolute;
+
+top:
+
+    -70px;
+
+right:
+
+    -70px;
+
+background:
+
+    rgba(
+        96,
+        165,
+        250,
+        0.17
+    );
+
+border-radius:
+
+    50%;
+
+
+}
+
+.course-card:nth-child(2)::before {
+
+
+background:
+
+    rgba(
+        236,
+        72,
+        153,
+        0.17
+    );
+
+
+}
+
+.course-card:nth-child(3)::before {
+
+
+background:
+
+    rgba(
+        250,
+        204,
+        21,
+        0.2
+    );
+
+
+}
+
+.course-card:nth-child(4)::before {
+
+
+background:
+
+    rgba(
+        6,
+        182,
+        212,
+        0.18
+    );
+
+
+}
+
+.course-card:nth-child(5)::before {
+
+
+background:
+
+    rgba(
+        124,
+        58,
+        237,
+        0.16
+    );
+
+
+}
+
+.course-card:nth-child(6)::before {
+
+
+background:
+
+    rgba(
+        249,
+        115,
+        22,
+        0.18
+    );
+
+
+}
+
+.course-card:hover {
+
+
+transform:
+
+    translateY(-14px)
+
+    rotate(-1deg);
+
+box-shadow:
+
+    0 27px 50px
+
+    rgba(
+        70,
+        50,
+        120,
+        0.2
+    );
+
+
+}
+
+.course-icon {
+
+
+width:
+
+    70px;
+
+height:
+
+    70px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    center;
+
+background:
+
+    linear-gradient(
+        135deg,
+        #dbeafe,
+        #ede9fe
+    );
+
+border-radius:
+
+    22px;
+
+font-size:
+
+    34px;
+
+box-shadow:
+
+    0 10px 20px
+
+    rgba(
+        80,
+        60,
+        130,
+        0.1
+    );
+
+transition:
+
+    0.4s;
+
+
+}
+
+.course-card:hover
+.course-icon {
+
+
+transform:
+
+    rotate(12deg)
+
+    scale(1.1);
+
+
+}
+
+.level {
+
+
+width:
+
+    fit-content;
+
+margin-top:
+
+    18px;
+
+padding:
+
+    6px
+
+    11px;
+
+color:
+
+    var(--green);
+
+background:
+
+    #dcfce7;
+
+border-radius:
+
+    30px;
+
+font-size:
+
+    9px;
+
+font-weight:
+
+    800;
+
+
+}
+
+.course-card h3 {
+
+
+margin:
+
+    14px
+
+    0
+
+    8px;
+
+color:
+
+    var(--dark-blue);
+
+font-family:
+
+    "Baloo 2",
+
+    sans-serif;
+
+font-size:
+
+    24px;
+
+
+}
+
+.course-card p {
+
+
+color:
+
+    var(--light-text);
+
+font-size:
+
+    11px;
+
+line-height:
+
+    1.8;
+
+
+}
+
+.course-info {
+
+
+margin:
+
+    auto
+
+    0
+
+    15px;
+
+display:
+
+    flex;
+
+justify-content:
+
+    space-between;
+
+color:
+
+    var(--purple);
+
+font-size:
+
+    10px;
+
+font-weight:
+
+    700;
+
+
+}
+
+.course-card button {
+
+
+width:
+
+    100%;
+
+padding:
+
+    13px;
+
+color:
+
+    white;
+
+background:
+
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--blue)
+    );
+
+border:
+
+    none;
+
+border-radius:
+
+    14px;
+
+font-weight:
+
+    700;
+
+transition:
+
+    0.3s;
+
+
+}
+
+.course-card button:hover {
+
+
+transform:
+
+    scale(1.03);
+
+box-shadow:
+
+    0 10px 23px
+
+    rgba(
+        37,
+        99,
+        235,
+        0.3
+    );
+
+
+}
+
+/* =========================
+17. FEATURES
+========================= */
+
+.features-section {
+
+
+background:
+
+    linear-gradient(
+
+        135deg,
+
+        #f3e8ff,
+
+        #eff6ff,
+
+        #fff7ed
+
+    );
+
+
+}
+
+.feature-grid {
+
+
+width:
+
+    min(
+        1100px,
+        100%
+    );
+
+margin:
+
+    auto;
+
+display:
+
+    grid;
+
+grid-template-columns:
+
+    repeat(
+        4,
+        1fr
+    );
+
+gap:
+
+    22px;
+
+
+}
+
+.feature-grid article {
+
+
+padding:
+
+    30px
+
+    20px;
+
+text-align:
+
+    center;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.75
+    );
+
+border:
+
+    2px solid
+
+    white;
+
+border-radius:
+
+    28px;
+
+transition:
+
+    0.4s;
+
+
+}
+
+.feature-grid article:hover {
+
+
+transform:
+
+    translateY(-12px)
+
+    rotate(2deg);
+
+box-shadow:
+
+    0 25px 45px
+
+    rgba(
+        80,
+        50,
+        130,
+        0.16
+    );
+
+
+}
+
+.feature-grid article > div {
+
+
+width:
+
+    75px;
+
+height:
+
+    75px;
+
+margin:
+
+    auto
+
+    auto
+
+    18px;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    center;
+
+background:
+
+    white;
+
+border-radius:
+
+    24px;
+
+font-size:
+
+    35px;
+
+box-shadow:
+
+    0 10px 25px
+
+    rgba(
+        80,
+        60,
+        130,
+        0.12
+    );
+
+
+}
+
+.feature-grid h3 {
+
+
+color:
+
+    var(--dark-blue);
+
+font-size:
+
+    15px;
+
+margin-bottom:
+
+    9px;
+
+
+}
+
+.feature-grid p {
+
+
+color:
+
+    var(--light-text);
+
+font-size:
+
+    11px;
+
+line-height:
+
+    1.8;
+
+
+}
+
+/* =========================
+18. CAREER SECTION
+========================= */
+
+.career-section {
+
+
+padding:
+
+    100px
+
+    8%;
+
+display:
+
+    grid;
+
+grid-template-columns:
+
+    1fr
+
+    0.8fr;
+
+align-items:
+
+    center;
+
+gap:
+
+    80px;
+
+background:
+
+    linear-gradient(
+
+        135deg,
+
+        #172554,
+
+        #312e81,
+
+        #701a75
+
+    );
+
+position:
+
+    relative;
+
+overflow:
+
+    hidden;
+
+
+}
+
+.career-section::before {
+
+
+content:
+
+    "🚀";
+
+position:
+
+    absolute;
+
+top:
+
+    30px;
+
+right:
+
+    10%;
+
+font-size:
+
+    100px;
+
+opacity:
+
+    0.1;
+
+animation:
+
+    floatCard
+
+    5s
+
+    infinite;
+
+
+}
+
+.career-text {
+
+
+position:
+
+    relative;
+
+z-index:
+
+    2;
+
+
+}
+
+.career-text > span {
+
+
+color:
+
+    var(--yellow);
+
+font-size:
+
+    11px;
+
+font-weight:
+
+    800;
+
+letter-spacing:
+
+    2px;
+
+
+}
+
+.career-text h2 {
+
+
+margin:
+
+    16px
+
+    0;
+
+color:
+
+    white;
+
+font-family:
+
+    "Baloo 2",
+
+    sans-serif;
+
+font-size:
+
+    54px;
+
+line-height:
+
+    1;
+
+
+}
+
+.career-text h2 strong {
+
+
+color:
+
+    var(--yellow);
+
+
+}
+
+.career-text > p {
+
+
+color:
+
+    #dbeafe;
+
+line-height:
+
+    1.9;
+
+
+}
+
+.career-text ul {
+
+
+list-style:
+
+    none;
+
+margin:
+
+    25px
+
+    0
+
+    32px;
+
+display:
+
+    grid;
+
+gap:
+
+    10px;
+
+
+}
+
+.career-text li {
+
+
+padding:
+
+    11px
+
+    15px;
+
+color:
+
+    white;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+border:
+
+    1px solid
+
+    rgba(
+        255,
+        255,
+        255,
+        0.1
+    );
+
+border-radius:
+
+    14px;
+
+font-size:
+
+    12px;
+
+transition:
+
+    0.3s;
+
+
+}
+
+.career-text li:hover {
+
+
+transform:
+
+    translateX(8px);
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.15
+    );
+
+
+}
+
+.interview-box {
+
+
+padding:
+
+    32px;
+
+position:
+
+    relative;
+
+z-index:
+
+    3;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.94
+    );
+
+border:
+
+    3px solid
+
+    white;
+
+border-radius:
+
+    30px;
+
+box-shadow:
+
+    0 30px 60px
+
+    rgba(
+        0,
+        0,
+        0,
+        0.3
+    );
+
+transform:
+
+    rotate(2deg);
+
+transition:
+
+    0.4s;
+
+
+}
+
+.interview-box:hover {
+
+
+transform:
+
+    rotate(0)
+
+    translateY(-10px);
+
+
+}
+
+.interview-top {
+
+
+padding-bottom:
+
+    18px;
+
+display:
+
+    flex;
+
+justify-content:
+
+    space-between;
+
+border-bottom:
+
+    1px solid
+
+    #e2e8f0;
+
+
+}
+
+.interview-top strong {
+
+
+color:
+
+    var(--dark-blue);
+
+
+}
+
+.interview-top span {
+
+
+padding:
+
+    5px
+
+    10px;
+
+color:
+
+    var(--green);
+
+background:
+
+    #dcfce7;
+
+border-radius:
+
+    30px;
+
+font-size:
+
+    9px;
+
+font-weight:
+
+    800;
+
+
+}
+
+.interview-box small {
+
+
+display:
+
+    block;
+
+margin-top:
+
+    25px;
+
+color:
+
+    var(--purple);
+
+
+}
+
+.interview-box h3 {
+
+
+margin:
+
+    15px
+
+    0
+
+    25px;
+
+color:
+
+    var(--dark-blue);
+
+font-size:
+
+    21px;
+
+line-height:
+
+    1.55;
+
+
+}
+
+.interview-box button {
+
+
+width:
+
+    100%;
+
+padding:
+
+    15px;
+
+color:
+
+    white;
+
+background:
+
+    linear-gradient(
+        135deg,
+        var(--purple),
+        var(--pink)
+    );
+
+border:
+
+    none;
+
+border-radius:
+
+    15px;
+
+font-weight:
+
+    800;
+
+
+}
+
+/* =========================
+19. FEEDBACK FORM
+========================= */
+
+.feedback-form {
+
+
+width:
+
+    min(
+        650px,
+        100%
+    );
+
+margin:
+
+    auto;
+
+padding:
+
+    35px;
+
+display:
+
+    grid;
+
+gap:
+
+    16px;
+
+background:
+
+    rgba(
+        255,
+        255,
+        255,
+        0.82
+    );
+
+border:
+
+    2px solid
+
+    white;
+
+border-radius:
+
+    30px;
+
+box-shadow:
+
+    0 25px 55px
+
+    rgba(
+        70,
+        50,
+        120,
+        0.12
+    );
+
+
+}
+
+.feedback-form input,
+
+.feedback-form select,
+
+.feedback-form textarea {
+
+
+width:
+
+    100%;
+
+padding:
+
+    15px;
+
+color:
+
+    var(--text);
+
+background:
+
+    #f8fafc;
+
+border:
+
+    2px solid
+
+    #e2e8f0;
+
+border-radius:
+
+    14px;
+
+outline:
+
+    none;
+
+transition:
+
+    0.3s;
+
+
+}
+
+.feedback-form textarea {
+
+
+min-height:
+
+    130px;
+
+resize:
+
+    vertical;
+
+
+}
+
+.feedback-form input:focus,
+
+.feedback-form select:focus,
+
+.feedback-form textarea:focus {
+
+
+border-color:
+
+    var(--purple);
+
+background:
+
+    white;
+
+box-shadow:
+
+    0 0 0 4px
+
+    rgba(
+        124,
+        58,
+        237,
+        0.1
+    );
+
+
+}
+
+/* =========================
+20. FOOTER
+========================= */
+
+footer {
+
+
+padding:
+
+    55px
+
+    7%;
+
+display:
+
+    flex;
+
+align-items:
+
+    center;
+
+justify-content:
+
+    space-between;
+
+gap:
+
+    30px;
+
+color:
+
+    #cbd5e1;
+
+background:
+
+    #0f172a;
+
+
+}
+
+footer h2 {
+
+
+color:
+
+    white;
+
+font-family:
+
+    "Baloo 2",
+
+    sans-serif;
+
+font-size:
+
+    30px;
+
+
+}
+
+footer h2 span {
+
+
+color:
+
+    var(--orange);
+
+
+}
+
+footer p {
+
+
+margin-top:
+
+    7px;
+
+font-size:
+
+    11px;
+
+
+}
+
+/* =========================
+21. DARK MODE
+========================= */
+
+body.dark-mode {
+
+
+--text:
+
+    #e2e8f0;
+
+--light-text:
+
+    #aab6c8;
+
+background:
+
+    #0b1020;
+
+
+}
+
+body.dark-mode
+.navbar {
+
+
+background:
+
+    rgba(
+        15,
+        23,
+        42,
+        0.82
+    );
+
+
+}
+
+body.dark-mode
+.hero,
+
+body.dark-mode
+.course-card,
+
+body.dark-mode
+.feature-grid article,
+
+body.dark-mode
+.feedback-form,
+
+body.dark-mode
+.interview-box {
+
+
+background:
+
+    rgba(
+        20,
+        28,
+        50,
+        0.9
+    );
+
+border-color:
+
+    rgba(
+        148,
+        163,
+        184,
+        0.2
+    );
+
+
+}
+
+body.dark-mode
+.hero h1,
+
+body.dark-mode
+.section-title h2,
+
+body.dark-mode
+.course-card h3,
+
+body.dark-mode
+.feature-grid h3,
+
+body.dark-mode
+.interview-box h3,
+
+body.dark-mode
+.interview-top strong {
+
+
+color:
+
+    white;
+
+
+}
+
+body.dark-mode
+.courses-section {
+
+
+background:
+
+    #0b1020;
+
+
+}
+
+body.dark-mode
+.features-section {
+
+
+background:
+
+    linear-gradient(
+        135deg,
+        #17112d,
+        #0b1830
+    );
+
+
+}
+
+body.dark-mode
+.feedback-form input,
+
+body.dark-mode
+.feedback-form select,
+
+body.dark-mode
+.feedback-form textarea {
+
+
+color:
+
+    white;
+
+background:
+
+    #111827;
+
+border-color:
+
+    #334155;
+
+
+}
+
+/* =========================
+22. ANIMATIONS
+========================= */
+
+@keyframes blobMove {
+
+
+from {
+
+    transform:
+
+        translate(
+            0,
+            0
+        )
+
+        scale(1);
+
+}
+
+to {
+
+    transform:
+
+        translate(
+            100px,
+            80px
+        )
+
+        scale(1.2);
+
+}
+
+
+}
+
+@keyframes gradientText {
+
+
+0% {
+
+    background-position:
+
+        0%;
+
+}
+
+100% {
+
+    background-position:
+
+        200%;
+
+}
+
+
+}
+
+@keyframes badgePulse {
+
+
+0%,
+100% {
+
+    transform:
+
+        scale(1);
+
+}
+
+50% {
+
+    transform:
+
+        scale(1.05);
+
+}
+
+
+}
+
+@keyframes spinGlow {
+
+
+from {
+
+    transform:
+
+        rotate(0);
+
+}
+
+to {
+
+    transform:
+
+        rotate(360deg);
+
+}
+
+
+}
+
+@keyframes floatCard {
+
+
+0%,
+100% {
+
+    transform:
+
+        translateY(0);
+
+}
+
+50% {
+
+    transform:
+
+        translateY(-15px);
+
+}
+
+
+}
+
+/* =========================
+23. TABLET
+========================= */
+
+@media screen
+and
+(max-width: 1050px) {
+
+
+.navigation {
+
+    display:
+
+        none;
+
+}
+
+.hero {
+
+    grid-template-columns:
+
+        1fr;
+
+    text-align:
+
+        center;
+
+}
+
+.welcome-badge {
+
+    margin-left:
+
+        auto;
+
+    margin-right:
+
+        auto;
+
+}
+
+.hero-buttons,
+
+.hero-stats {
+
+    justify-content:
+
+        center;
+
+}
+
+.course-grid {
+
+    grid-template-columns:
+
+        repeat(
+            2,
+            1fr
+        );
+
+}
+
+.feature-grid {
+
+    grid-template-columns:
+
+        repeat(
+            2,
+            1fr
+        );
+
+}
+
+.career-section {
+
+    grid-template-columns:
+
+        1fr;
+
+}
+
+
+}
+
+/* =========================
+24. MOBILE
+========================= */
+
+@media screen
+and
+(max-width: 650px) {
+
+
+.navbar {
+
+    width:
+
+        95%;
+
+    padding:
+
+        10px;
+
+}
+
+.logo {
+
+    font-size:
+
+        19px;
+
+}
+
+.logo-icon {
+
+    width:
+
+        42px;
+
+    height:
+
+        42px;
+
+}
+
+.register-button {
+
+    padding:
+
+        11px;
+
+    font-size:
+
+        11px;
+
+}
+
+.theme-button {
+
+    width:
+
+        40px;
+
+    height:
+
+        40px;
+
+}
+
+.hero {
+
+    width:
+
+        95%;
+
+    padding:
+
+        30px
+
+        18px;
+
+    border-radius:
+
+        30px;
+
+}
+
+.hero h1 {
+
+    font-size:
+
+        49px;
+
+}
+
+.hero-description {
+
+    font-size:
+
+        13px;
+
+}
+
+.hero-visual {
+
+    min-height:
+
+        390px;
+
+}
+
+.code-window {
+
+    transform:
+
+        none;
+
+}
+
+.code-content {
+
+    padding:
+
+        28px
+
+        18px;
+
+    font-size:
+
+        12px;
+
+}
+
+.floating-card {
+
+    transform:
+
+        scale(0.8);
+
+}
+
+.python-progress {
+
+    right:
+
+        -25px;
+
+}
+
+.achievement {
+
+    left:
+
+        -28px;
+
+}
+
+.course-grid,
+
+.feature-grid {
+
+    grid-template-columns:
+
+        1fr;
+
+}
+
+.courses-section,
+
+.features-section {
+
+    padding:
+
+        70px
+
+        5%;
+
+}
+
+.career-section {
+
+    padding:
+
+        70px
+
+        6%;
+
+}
+
+.career-text h2 {
+
+    font-size:
+
+        44px;
+
+}
+
+.interview-box {
+
+    padding:
+
+        24px;
+
+    transform:
+
+        none;
+
+}
+
+.feedback-form {
+
+    padding:
+
+        22px;
+
+}
+
+footer {
+
+    flex-direction:
+
+        column;
+
+    align-items:
+
+        flex-start;
+
+}
+
+
+}
+
+/* =====================================
+   QUIZ DASHBOARD SECTION
+===================================== */
+
+
+.quiz-container{
+
+    padding:80px 7%;
+
+    background:#f8fafc;
+
+}
+
+
+
+.quiz-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:35px;
+
+    margin-top:40px;
+
+}
+
+
+
+
+/* QUIZ BOX */
+
+
+.quiz-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border:2px solid #e5e7eb;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:all 0.35s ease;
+
+}
+
+
+
+
+
+.quiz-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#6366f1;
+
+    box-shadow:
+
+    0 20px 40px
+    rgba(0,0,0,0.12);
+
+}
+
+
+
+
+
+/* TOP COLOR STRIP */
+
+
+.quiz-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:8px;
+
+    background:#6366f1;
+
+}
+
+
+
+
+
+/* ICON BOX */
+
+
+.quiz-icon{
+
+    width:80px;
+
+    height:80px;
+
+    margin:15px auto 20px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    font-size:40px;
+
+
+    border-radius:20px;
+
+
+    background:#eef2ff;
+
+}
+
+
+
+
+
+.quiz-card h3{
+
+    font-size:24px;
+
+    color:#111827;
+
+    margin-bottom:12px;
+
+}
+
+
+
+
+
+.quiz-card p{
+
+    color:#6b7280;
+
+    font-size:16px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+/* BUTTON */
+
+
+.quiz-card a{
+
+
+    display:inline-block;
+
+
+    padding:12px 30px;
+
+
+    border-radius:12px;
+
+
+    background:#4f46e5;
+
+
+    color:white;
+
+
+    text-decoration:none;
+
+
+    font-weight:600;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+.quiz-card a:hover{
+
+
+    background:#3730a3;
+
+
+    transform:scale(1.05);
+
+
+}
+
+
+
+
+
+
+/* INDIVIDUAL BOX COLORS */
+
+
+.quiz-card:nth-child(1)::before{
+
+background:#f97316;
+
+}
+
+
+.quiz-card:nth-child(2)::before{
+
+background:#06b6d4;
+
+}
+
+
+.quiz-card:nth-child(3)::before{
+
+background:#eab308;
+
+}
+
+
+.quiz-card:nth-child(4)::before{
+
+background:#22c55e;
+
+}
+
+
+.quiz-card:nth-child(5)::before{
+
+background:#6366f1;
+
+}
+
+
+.quiz-card:nth-child(6)::before{
+
+background:#ef4444;
+
+}
+
+
+
+
+
+.quiz-card:nth-child(1)
+.quiz-icon{
+
+background:#ffedd5;
+
+}
+
+
+
+.quiz-card:nth-child(2)
+.quiz-icon{
+
+background:#cffafe;
+
+}
+
+
+
+.quiz-card:nth-child(3)
+.quiz-icon{
+
+background:#fef9c3;
+
+}
+
+
+
+.quiz-card:nth-child(4)
+.quiz-icon{
+
+background:#dcfce7;
+
+}
+
+
+
+.quiz-card:nth-child(5)
+.quiz-icon{
+
+background:#e0e7ff;
+
+}
+
+
+
+.quiz-card:nth-child(6)
+.quiz-icon{
+
+background:#fee2e2;
+
+}
+
+
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:1000px){
+
+
+.quiz-grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:650px){
+
+
+.quiz-grid{
+
+grid-template-columns:
+1fr;
+
+}
+
+
+}
+/* =====================================
+   CERTIFICATE SECTION
+===================================== */
+
+
+.certificate-section{
+
+    padding:80px 8%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fefce8,
+        #eef2ff
+    );
+
+}
+
+
+
+.certificate-form{
+
+    max-width:600px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 20px 40px
+    rgba(0,0,0,0.12);
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+
+.certificate-form input,
+.certificate-form select{
+
+
+    padding:15px;
+
+    border-radius:12px;
+
+    border:2px solid #e5e7eb;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+
+
+.certificate-form input:focus,
+.certificate-form select:focus{
+
+
+    border-color:#6366f1;
+
+}
+
+
+
+
+
+.certificate-form button{
+
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #f59e0b,
+        #ef4444
+    );
+
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+
+}
+
+
+
+.certificate-form button:hover{
+
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================
+   LUXURY CODING ACADEMY CERTIFICATE
+========================================== */
+
+
+.certificate{
+
+    max-width:1000px;
+
+    margin:60px auto;
+
+    padding:25px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 30px 70px
+    rgba(0,0,0,0.35);
+
+}
+
+
+
+
+.certificate-border{
+
+
+    border:4px solid #fbbf24;
+
+    padding:60px 50px;
+
+    text-align:center;
+
+    position:relative;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #fffdf5,
+        #ffffff
+    );
+
+
+    border-radius:15px;
+
+
+
+}
+
+
+/* INNER GOLD BORDER */
+
+.certificate-border::after{
+
+
+    content:"";
+
+    position:absolute;
+
+    inset:15px;
+
+    border:2px solid #d97706;
+
+    border-radius:10px;
+
+    pointer-events:none;
+
+
+}
+
+
+
+
+
+/* LOGO */
+
+
+.certificate-border h1{
+
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+
+    color:#1e3a8a;
+
+    font-weight:800;
+
+
+}
+
+
+
+
+
+.certificate-border h1::first-letter{
+
+    color:#f59e0b;
+
+}
+
+
+
+
+
+/* TAG LINE */
+
+
+.certificate-border p:first-of-type{
+
+
+    font-size:18px;
+
+    color:#64748b;
+
+    letter-spacing:1px;
+
+
+}
+
+
+
+
+
+
+/* MAIN TITLE */
+
+
+.certificate-border h2{
+
+
+    font-size:34px;
+
+    margin:25px 0;
+
+
+    color:#92400e;
+
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+
+}
+
+
+
+
+
+/* STUDENT NAME */
+
+
+.certificate-border h3{
+
+
+    margin:35px 0;
+
+
+    font-size:48px;
+
+
+    color:#b45309;
+
+
+    font-family:
+
+    "Brush Script MT",
+    cursive;
+
+
+    border-bottom:
+
+    2px solid #fbbf24;
+
+
+    display:inline-block;
+
+
+    padding:0 40px 10px;
+
+
+}
+
+
+
+
+
+/* COURSE BADGE */
+
+
+#certificateCourse{
+
+
+    display:inline-block;
+
+
+    padding:
+
+    15px 45px;
+
+
+    margin:20px;
+
+
+    border-radius:50px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #f59e0b,
+        #d97706
+    );
+
+
+    color:white;
+
+
+    font-size:28px;
+
+
+    font-weight:800;
+
+
+    box-shadow:
+
+    0 10px 25px
+    rgba(217,119,6,0.35);
+
+
+}
+
+
+
+
+
+/* TROPHY ICON */
+
+
+.certificate-border::before{
+
+
+    content:"🏆";
+
+
+    position:absolute;
+
+
+    top:25px;
+
+
+    left:35px;
+
+
+    font-size:55px;
+
+
+}
+
+
+
+
+
+/* DESCRIPTION TEXT */
+
+
+.certificate-border p{
+
+
+    font-size:18px;
+
+    color:#475569;
+
+    line-height:1.7;
+
+
+}
+
+
+
+
+
+/* FOOTER */
+
+
+.certificate-footer{
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    margin-top:60px;
+
+
+    padding:0 40px;
+
+
+}
+
+
+
+
+.certificate-footer div{
+
+
+    text-align:center;
+
+
+    font-weight:700;
+
+
+    color:#334155;
+
+
+}
+
+
+
+
+
+.certificate-footer div:first-child::before{
+
+
+    content:"✍️";
+
+
+    display:block;
+
+
+    font-size:35px;
+
+
+}
+
+
+
+
+
+.certificate-footer div:last-child::before{
+
+
+    content:"🏫";
+
+
+    display:block;
+
+
+    font-size:35px;
+
+
+}
+
+
+
+
+
+/* DOWNLOAD BUTTON */
+
+
+#downloadCertificate{
+
+
+    display:block;
+
+
+    margin:40px auto;
+
+
+    padding:15px 45px;
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+
+#downloadCertificate:hover{
+
+
+    transform:translateY(-5px);
+
+
+    box-shadow:
+
+    0 15px 30px
+    rgba(37,99,235,0.4);
+
+
+}
+
+
+
+
+
+@media(max-width:700px){
+
+
+.certificate-border{
+
+padding:40px 20px;
+
+}
+
+
+
+.certificate-border h1{
+
+font-size:32px;
+
+}
+
+
+
+.certificate-border h2{
+
+font-size:24px;
+
+}
+
+
+
+.certificate-border h3{
+
+font-size:32px;
+
+}
+
+
+
+.certificate-footer{
+
+flex-direction:column;
+
+gap:30px;
+
+}
+
+
+
+}
+
+/* ==========================================
+   INTERVIEW PREPARATION DASHBOARD
+========================================== */
+
+
+.interview-section{
+
+    padding:80px 20px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #f8fafc,
+        #eef2ff
+    );
+
+}
+
+
+
+
+
+.interview-category-grid{
+
+
+    max-width:1200px;
+
+    margin:50px auto;
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(
+        auto-fit,
+        minmax(260px,1fr)
+    );
+
+
+    gap:30px;
+
+
+}
+
+
+
+
+
+
+
+.interview-card{
+
+
+    background:white;
+
+
+    padding:35px 25px;
+
+
+    border-radius:25px;
+
+
+    text-align:center;
+
+
+    box-shadow:
+
+    0 15px 40px
+    rgba(0,0,0,0.08);
+
+
+    transition:.4s;
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+
+
+
+.interview-card::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:120px;
+
+
+    height:120px;
+
+
+    background:
+
+    radial-gradient(
+        circle,
+        #6366f1,
+        transparent
+    );
+
+
+    top:-60px;
+
+
+    right:-60px;
+
+
+    opacity:.15;
+
+
+}
+
+
+
+
+
+
+.interview-card:hover{
+
+
+    transform:
+
+    translateY(-12px);
+
+
+    box-shadow:
+
+    0 25px 60px
+    rgba(99,102,241,.25);
+
+
+}
+
+
+
+
+
+
+
+
+.interview-icon{
+
+
+    width:80px;
+
+
+    height:80px;
+
+
+    margin:auto;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    font-size:40px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #6366f1,
+        #a855f7
+    );
+
+
+    color:white;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+
+
+
+.interview-card h3{
+
+
+    font-size:24px;
+
+
+    margin-bottom:15px;
+
+
+    color:#1e293b;
+
+
+}
+
+
+
+
+
+
+
+
+.interview-card p{
+
+
+    color:#64748b;
+
+
+    line-height:1.6;
+
+
+    min-height:70px;
+
+
+}
+
+
+
+
+
+
+
+
+.interview-card button{
+
+
+    margin-top:20px;
+
+
+    padding:14px 25px;
+
+
+    border:none;
+
+
+    border-radius:30px;
+
+
+    cursor:pointer;
+
+
+    font-size:16px;
+
+
+    font-weight:700;
+
+
+    color:white;
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+
+
+
+.interview-card button:hover{
+
+
+    transform:scale(1.08);
+
+
+}
+
+
+
+
+
+
+
+
+/* QUESTION DISPLAY BOX */
+
+
+.interview-question-box{
+
+
+    max-width:1000px;
+
+
+    margin:40px auto;
+
+
+    padding:40px;
+
+
+    background:white;
+
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+
+    0 20px 50px
+    rgba(0,0,0,.1);
+
+
+    text-align:center;
+
+
+}
+
+
+
+
+
+
+.interview-question-box h2{
+
+
+    color:#334155;
+
+
+}
+
+
+
+
+
+
+
+
+/* QUESTION CARDS */
+
+
+.interview-question{
+
+
+    text-align:left;
+
+
+    padding:25px;
+
+
+    margin:20px 0;
+
+
+    border-radius:18px;
+
+
+    background:#f8fafc;
+
+
+    border-left:
+
+    5px solid #6366f1;
+
+
+}
+
+
+
+
+
+
+
+.interview-question h4{
+
+
+    color:#1e293b;
+
+
+    font-size:19px;
+
+
+}
+
+
+
+
+
+
+.answer{
+
+
+    margin-top:15px;
+
+
+    padding:15px;
+
+
+    border-radius:12px;
+
+
+    background:#eef2ff;
+
+
+    color:#334155;
+
+
+    display:none;
+
+
+}
+
+
+
+
+
+
+.show-answer{
+
+
+    margin-top:15px;
+
+
+    padding:10px 20px;
+
+
+    border:none;
+
+
+    border-radius:20px;
+
+
+    cursor:pointer;
+
+
+    background:#10b981;
+
+
+    color:white;
+
+
+    font-weight:bold;
+
+
+}
+
+
+
+
+
+
+@media(max-width:700px){
+
+
+.interview-section{
+
+padding:50px 15px;
+
+}
+
+
+.interview-question-box{
+
+padding:25px 15px;
+
+}
+
+
+}
+/* =====================================
+   INTERVIEW DIFFICULTY BADGES
+===================================== */
+
+
+.difficulty{
+
+    display:inline-block;
+
+    padding:6px 15px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.beginner{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+}
+
+
+
+.intermediate{
+
+    background:#fef9c3;
+
+    color:#a16207;
+
+}
+
+
+
+.advanced{
+
+    background:#fee2e2;
+
+    color:#b91c1c;
+
+}
