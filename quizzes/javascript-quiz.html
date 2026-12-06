@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript Quiz | Code Classroom</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Nunito:wght@400;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="../css/quiz.css">
+
+</head>
+
+<body>
+
+<!-- ======================================================
+NAVBAR
+====================================================== -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <div class="logo-text">
+            <strong>Code Classroom</strong>
+            <span>Learn Programming</span>
+        </div>
+
+    </div>
+
+    <nav>
+
+        <a href="../index.html">Home</a>
+
+        <a href="../courses/html.html">Courses</a>
+
+        <a href="#">Learning Path</a>
+
+        <a href="../interview.html">Interview Prep</a>
+
+    </nav>
+
+</header>
+
+<!-- ======================================================
+HERO
+====================================================== -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="course-tag">
+
+            JAVASCRIPT QUIZ
+
+        </span>
+
+        <h1>
+
+            Test Your JavaScript Skills
+
+        </h1>
+
+        <p>
+
+            Answer 15 carefully selected JavaScript questions.
+            Earn XP, improve your knowledge and track your progress.
+
+        </p>
+
+        <div class="quiz-info">
+
+            <div class="info-card">
+
+                <h3>15</h3>
+
+                <span>Questions</span>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>20</h3>
+
+                <span>Minutes</span>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>150 XP</h3>
+
+                <span>Reward</span>
+
+            </div>
+
+        </div>
+
+        <button
+            id="startQuiz"
+            class="start-btn">
+
+            Start Quiz
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div class="code-card">
+
+            <div class="code-header">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+<pre>
+&lt;html&gt;
+
+   &lt;head&gt;
+
+      &lt;title&gt;
+
+      JavaScript Quiz
+
+      &lt;/title&gt;
+
+   &lt;/head&gt;
+
+&lt;/html&gt;
+</pre>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+QUIZ SECTION
+====================================================== -->
+
+<section
+class="quiz-section hidden"
+id="quizSection">
+
+<div class="quiz-top">
+
+<div>
+
+<h3 id="questionNumber">
+
+Question 1 of 15
+
+</h3>
+
+<div class="progress">
+
+<div
+class="progress-fill"
+id="progressFill">
+
+</div>
+
+</div>
+
+</div>
+
+<div
+class="timer"
+id="timer">
+
+20:00
+
+</div>
+
+</div>
+
+<div
+class="question-card">
+
+<h2
+id="questionText">
+
+Question comes here
+
+</h2>
+
+<div
+id="options">
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button
+id="prevBtn">
+
+Previous
+
+</button>
+
+<button
+id="nextBtn">
+
+Next
+
+</button>
+
+<button
+id="submitBtn">
+
+Submit Quiz
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+RESULT
+====================================================== -->
+
+<section
+class="result-section hidden"
+id="resultSection">
+
+<div class="result-card">
+
+<h1>
+
+🎉 Quiz Completed
+
+</h1>
+
+<h2
+id="scoreText">
+
+13 / 15
+
+</h2>
+
+<p
+id="scoreMessage">
+
+Excellent Work!
+
+</p>
+
+<button
+onclick="location.reload()">
+
+Try Again
+
+</button>
+
+</div>
+
+</section>
+
+<script src="../js/javascript-quiz.js"></script>
+
+</body>
+</html>
